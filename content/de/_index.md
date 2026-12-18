@@ -6,7 +6,7 @@ description: "Kuratierte, frei verfügbare Materialien für Englisch, Französis
 <div class="hero">
 <div class="kicker">KURATIERT UND FREI VERFÜGBAR</div>
 
-Eine kuratierte Sammlung frei zugänglicher Online-Ressourcen für Englisch, Französisch und Deutsch als Fremdsprache. Jede Ressource ist manuell geprüft, nach Niveau und Fertigkeit eingeordnet und mit kuratorischen Anmerkungen versehen.
+Die Sammlung umfasst frei zugängliche Online-Materialien für Englisch, Französisch und Deutsch als Fremdsprache. Jede Ressource wird einzeln von Hand geprüft, nach Niveau und Fertigkeit eingeordnet und kommentiert.
 
 </div>
 
@@ -18,7 +18,7 @@ Eine kuratierte Sammlung frei zugänglicher Online-Ressourcen für Englisch, Fra
 
 ### [Nach Sprache](nach_sprache/englisch/)
 
-Englisch, Französisch und Deutsch — jede Sprache mit einer eigenen kuratierten Auswahl.
+Für Englisch, Französisch und Deutsch steht jeweils eine eigene Auswahl zur Verfügung.
 
 </div>
 
@@ -26,7 +26,7 @@ Englisch, Französisch und Deutsch — jede Sprache mit einer eigenen kuratierte
 
 ### [Nach Fertigkeit](nach_fertigkeit/hoeren/)
 
-Hören, Lesen, Schreiben, Sprechen, Grammatik, Wortschatz und Landeskunde — direkter Zugriff.
+Wählen Sie Hören, Lesen, Schreiben, Sprechen, Grammatik, Wortschatz oder Landeskunde.
 
 </div>
 
@@ -34,7 +34,7 @@ Hören, Lesen, Schreiben, Sprechen, Grammatik, Wortschatz und Landeskunde — di
 
 ### [Nach Niveau](nach_niveau/a1/)
 
-Von A1 bis C1 — alle Ressourcen, die für das gewählte CEFR-Niveau geeignet sind.
+Wählen Sie ein CEFR-Niveau von A1 bis C1, um alle dafür geeigneten Ressourcen anzuzeigen.
 
 </div>
 
@@ -42,7 +42,7 @@ Von A1 bis C1 — alle Ressourcen, die für das gewählte CEFR-Niveau geeignet s
 
 ### [Nach Unit](nach_unit/efl/)
 
-Direkt passend zu den Unterrichtseinheiten der Schwestern-Sites EFL, FLE und DaF.
+Hier finden Sie die Materialien, die einzelnen Unterrichtseinheiten von EFL, FLE und DaF zugeordnet sind.
 
 </div>
 

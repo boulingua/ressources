@@ -6,7 +6,7 @@ description: "Curated, freely accessible materials for English, French and Germa
 <div class="hero">
 <div class="kicker">CURATED AND FREELY AVAILABLE</div>
 
-A curated collection of freely accessible online resources for English, French and German as a foreign language. Every resource is reviewed by hand, classified by level and skill, and accompanied by editorial notes.
+The collection covers freely accessible online resources for English, French and German as a foreign language. Each resource is reviewed individually by hand, classified by level and skill, and annotated by the editor.
 
 </div>
 
@@ -18,7 +18,7 @@ A curated collection of freely accessible online resources for English, French a
 
 ### [By language](nach_sprache/englisch/)
 
-English, French and German — each language with its own curated selection.
+Separate selections are available for English, French and German.
 
 </div>
 
@@ -26,7 +26,7 @@ English, French and German — each language with its own curated selection.
 
 ### [By skill](nach_fertigkeit/hoeren/)
 
-Listening, reading, writing, speaking, grammar, vocabulary and culture — direct access.
+Select listening, reading, writing, speaking, grammar, vocabulary or culture.
 
 </div>
 
@@ -34,7 +34,7 @@ Listening, reading, writing, speaking, grammar, vocabulary and culture — direc
 
 ### [By level](nach_niveau/a1/)
 
-From A1 to C1 — every resource suitable for the chosen CEFR level.
+Select a CEFR level from A1 to C1 to display all resources suitable for that level.
 
 </div>
 
@@ -42,7 +42,7 @@ From A1 to C1 — every resource suitable for the chosen CEFR level.
 
 ### [By unit](nach_unit/efl/)
 
-Directly mapped to the units of the sister sites EFL, FLE and DaF.
+Find the resources assigned to individual units on the EFL, FLE and DaF sites.
 
 </div>
 

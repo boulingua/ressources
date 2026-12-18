@@ -6,7 +6,7 @@ description: "Ressources sélectionnées et librement accessibles pour l'anglais
 <div class="hero">
 <div class="kicker">SÉLECTIONNÉ ET LIBREMENT ACCESSIBLE</div>
 
-Une sélection de ressources en ligne librement accessibles pour l'anglais, le français et l'allemand langue étrangère. Chaque ressource est vérifiée à la main, classée par niveau et par compétence, et accompagnée de notes éditoriales.
+La sélection porte sur des ressources en ligne librement accessibles pour l’anglais, le français et l’allemand langue étrangère. Chaque ressource fait l’objet d’une vérification manuelle, d’un classement par niveau et par compétence et d’une note éditoriale.
 
 </div>
 
@@ -18,7 +18,7 @@ Une sélection de ressources en ligne librement accessibles pour l'anglais, le f
 
 ### [Par langue](nach_sprache/englisch/)
 
-Anglais, français et allemand — chaque langue avec sa propre sélection.
+Une sélection distincte est proposée pour l’anglais, le français et l’allemand.
 
 </div>
 
@@ -26,7 +26,7 @@ Anglais, français et allemand — chaque langue avec sa propre sélection.
 
 ### [Par compétence](nach_fertigkeit/hoeren/)
 
-Compréhension orale, écrite, expression écrite, expression orale, grammaire, lexique et culture — accès direct.
+Choisissez la compréhension orale ou écrite, l’expression écrite ou orale, la grammaire, le lexique ou la culture.
 
 </div>
 
@@ -34,7 +34,7 @@ Compréhension orale, écrite, expression écrite, expression orale, grammaire, 
 
 ### [Par niveau](nach_niveau/a1/)
 
-De A1 à C1 — toutes les ressources adaptées au niveau CECR choisi.
+Sélectionnez un niveau du CECR, de A1 à C1, pour afficher toutes les ressources adaptées à ce niveau.
 
 </div>
 
@@ -42,7 +42,7 @@ De A1 à C1 — toutes les ressources adaptées au niveau CECR choisi.
 
 ### [Par unité](nach_unit/efl/)
 
-Directement aligné sur les unités des sites jumeaux EFL, FLE et DaF.
+Retrouvez les ressources associées à chaque unité des sites EFL, FLE et DaF.
 
 </div>
 
