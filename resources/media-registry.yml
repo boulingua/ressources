@@ -1728,7 +1728,7 @@
   acquisition_ref: commons-en-pronunciation
   redistributable: true
   archived: true
-  archive_paths: [resources/_downloads/en/audio/"Gyro"_proscribed_pronunciation.wav, resources/_downloads/en/audio/3thereweresomesAmEng.wav, resources/_downloads/en/audio/A_boy2.ogg]
+  archive_paths: [resources/_downloads/en/audio/Gyro_proscribed_pronunciation.wav, resources/_downloads/en/audio/3thereweresomesAmEng.wav, resources/_downloads/en/audio/A_boy2.ogg]
 
 - id: en-wikibooks-languages
   language: en

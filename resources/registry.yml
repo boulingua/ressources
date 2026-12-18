@@ -234,7 +234,7 @@
   downloads:
   - url: >-
       https://upload.wikimedia.org/wikipedia/commons/3/31/%22Gyro%22_proscribed_pronunciation.wav
-    path: resources/_downloads/en/audio/"Gyro"_proscribed_pronunciation.wav
+    path: resources/_downloads/en/audio/Gyro_proscribed_pronunciation.wav
     sha256: 5538a45ec5050e0702ff8a614932b92643b933c832e27638e2baac1263b18359
     bytes: 323630
     licence: CC BY-SA 4.0
