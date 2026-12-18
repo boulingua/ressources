@@ -333,3 +333,48 @@ body.colorscheme-dark .colorscheme-toggle .cs-icon--sun { display: inline-block;
   body.colorscheme-auto .colorscheme-toggle .cs-icon--moon { display: none; }
   body.colorscheme-auto .colorscheme-toggle .cs-icon--sun { display: inline-block; }
 }
+
+/* The grey resource directory sits alongside the three worksheet colours. */
+body[class*="colorscheme-"] {
+  /* a7-allow: Boulingua worksheet edition 1.1, resource directory swatches from website/data/worksheets.yaml. */
+  --catalogue-edge: #818A94;
+  --catalogue-text: #48535F; --catalogue-paper: #F0F2F4;
+  --catalogue-bright: #CFD6DE; --catalogue-night: #2B333C;
+  --accent: light-dark(var(--catalogue-text), var(--catalogue-bright));
+  --accent-hover: var(--fg);
+  --surface: light-dark(var(--catalogue-paper), var(--catalogue-night));
+  --boulingua-accent: var(--accent);
+  --boulingua-accent-hover: var(--accent-hover);
+  color: var(--fg);
+  background: var(--bg);
+}
+body.colorscheme-light { color-scheme: light; }
+body.colorscheme-dark { color-scheme: dark; }
+body.colorscheme-auto { color-scheme: light dark; }
+body[class] .navigation { border-bottom: 3px solid var(--catalogue-edge); }
+body[class] .content a, body[class] .footer a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+body[class] .content a:hover, body[class] .footer a:hover { color: var(--fg); }
+body[class] .content .entry-card, body[class] .content .resource-card {
+  border-inline-start: .45rem solid var(--catalogue-edge);
+}
+body[class] .resource-badges .skill-badge, body[class] .ov-chip.active {
+  background: var(--catalogue-text);
+  color: var(--catalogue-paper);
+}
+body[class] .navigation #dark-mode-toggle {
+  position: static;
+  margin: 0;
+  color: var(--accent);
+  border: 1px solid var(--catalogue-edge);
+  border-radius: 50%;
+  width: 3.8rem;
+  height: 3.8rem;
+}
+body[class] :is(a, summary, button) { transition-property: transform, box-shadow; }
+body[class] .content article p { text-align: start; }
+body[class] .content .card-grid { grid-template-columns: repeat(auto-fit, minmax(min(32rem, 100%), 1fr)); }
+body[class] .hero p { max-width: 66rem; }
