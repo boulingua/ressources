@@ -1,7 +1,7 @@
 ---
 title: "Übersicht aller Ressourcen"
-description: "Nach Sprache, Fertigkeit oder Niveau filtern. Jeder Eintrag führt zu ähnlichen Materialien. Das Netzwerk zeigt ihre Verbindungen. Die Filter arbeiten im Browser."
+description: "Filtern Sie die Materialien in Ihrem Browser nach Sprache, Fertigkeit oder Niveau. Ähnliche Materialien finden Sie im jeweiligen Eintrag oder über das Netzwerk."
 layout: overview
 ---
 
-Nach Sprache, Fertigkeit oder Niveau filtern. Jeder Eintrag führt zu ähnlichen Materialien. Das Netzwerk zeigt ihre Verbindungen. Die Filter arbeiten im Browser.
+Filtern Sie die Materialien in Ihrem Browser nach Sprache, Fertigkeit oder Niveau. Ähnliche Materialien finden Sie im jeweiligen Eintrag oder über das Netzwerk.

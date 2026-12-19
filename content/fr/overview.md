@@ -1,7 +1,7 @@
 ---
 title: "Aperçu de toutes les ressources"
-description: "Filtrez par langue, compétence ou niveau. Ouvrez une fiche pour découvrir des ressources similaires ou explorez le réseau. Les filtres fonctionnent dans votre navigateur."
+description: "Dans votre navigateur, filtrez les ressources par langue, compétence ou niveau. Pour trouver des ressources similaires, ouvrez une fiche ou explorez le réseau."
 layout: overview
 ---
 
-Filtrez par langue, compétence ou niveau. Ouvrez une fiche pour découvrir des ressources similaires ou explorez le réseau. Les filtres fonctionnent dans votre navigateur.
+Dans votre navigateur, filtrez les ressources par langue, compétence ou niveau. Pour trouver des ressources similaires, ouvrez une fiche ou explorez le réseau.

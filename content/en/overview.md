@@ -1,7 +1,7 @@
 ---
 title: "Overview of all resources"
-description: "Filter by language, skill or level. Open an entry to see related resources, or explore the network. Filtering takes place in your browser."
+description: "Filter the resources by language, skill or level in your browser. To find related materials, open an entry or explore the links in the network."
 layout: overview
 ---
 
-Filter by language, skill or level. Open an entry to see related resources, or explore the network. Filtering takes place in your browser.
+Filter the resources by language, skill or level in your browser. To find related materials, open an entry or explore the links in the network.
