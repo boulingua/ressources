@@ -74,6 +74,8 @@ Editorial independence is the defining axis for Chinese-language media and it sp
 **Registration-gated (free account; verify manually):**
 - 全球華文網 學華語向前走 (OCAC) — https://www.huayuworld.org/
 - 中央研究院平衡語料庫 (Academia Sinica ASBC) — https://asbc.iis.sinica.edu.tw/
+
+**Free reading**
 - 台灣光華雜誌 Taiwan Panorama — https://www.taiwan-panorama.com/zh
 
 **Wikimedia:** All 8 entries verified live against Special:Statistics / Commons category pages / Tatoeba stats / Internet Archive on 2026-07-22. Counts cited are from those pages.
