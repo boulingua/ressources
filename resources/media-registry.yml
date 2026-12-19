@@ -688,7 +688,7 @@
   category: print-press
   name: "台灣光華雜誌 Taiwan Panorama"
   publisher: "Ministry of Foreign Affairs, Republic of China (Taiwan) — 光華畫報雜誌社"
-  url: https://www.taiwan-panorama.com/
+  url: https://www.taiwan-panorama.com/zh
   medium: [text]
   transcript: n/a
   subtitles: n/a
@@ -4412,7 +4412,7 @@
   category: transcript-corpus
   name: "日本語話し言葉コーパス / Corpus of Spontaneous Japanese (CSJ)"
   publisher: "NINJAL (国立国語研究所)"
-  url: https://clrd.ninjal.ac.jp/csj/en/
+  url: https://www.ninjal.ac.jp/english/resources/search/
   medium: [audio, text]
   transcript: full
   subtitles: n/a
@@ -4426,6 +4426,7 @@
   sensitivity: none
   topic_tags: [spoken-japanese, phonetics, corpus, research, transcription]
   pedagogical_notes: >
+      Select “Corpus of Spontaneous Japanese (CSJ)” in the NINJAL catalogue.
       Large academic corpus of transcribed spontaneous Japanese (mostly
       monologue lectures plus some dialogue, ~3,300 recordings) with time-
       aligned audio, searchable online via the free Chunagon interface after
