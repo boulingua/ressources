@@ -78,4 +78,4 @@ d'introduire une réclamation auprès d'une autorité de
 contrôle (art. 77 RGPD). L'autorité compétente est le
 Délégué saxon à la protection des données et à la
 transparence, Devrientstraße 1, 01067 Dresde,
-<https://www.saechsdsb.de/>.
+<https://www.datenschutz.sachsen.de/>.

@@ -74,4 +74,4 @@ right to lodge a complaint with a supervisory authority
 (Article 77 GDPR). The competent authority is the Saxon
 Commissioner for Data Protection and Transparency,
 Devrientstraße 1, 01067 Dresden,
-<https://www.saechsdsb.de/>.
+<https://www.datenschutz.sachsen.de/>.

@@ -151,12 +151,12 @@ French remains one of the richest languages for authentic, free, public-service 
 **Flags:**
 - `sensitivity` — Mainstream news / current-affairs set (news-general): sensitivity 'news-general' applies to: franceinfo, France Inter, France Culture (LSD), RTBF Auvio, Radio-Canada OHdio, ARTE, Le francais facile avec RFI, Apprendre le francais avec TV5MONDE, The Conversation France, and 1jour1actu. These inevitably cover politics, conflict, elections and crime. Use each entry's topic_tags so a course can select neutral registers (economy, science, culture) and avoid campaign/atrocity material.
 - `sensitivity` — Gallica & Litteratureaudio.com: sensitivity 'historical-context': 19th/early-20th-century public-domain texts contain period-typical prejudice, colonial framing and archaic spelling. Flag when used as source material.
-- `registration-gated` — CLAPI - Corpus de Langues Parlees en Interaction: Online consultation is free; some corpus data downloads may require a free academic account. Licence is research-oriented and not clearly stated (recorded 'unknown'). Additionally, the HTTPS canonical URL could not be confirmed this session (fetch refused on :443) - verify at ingestion.
+- `registration-gated` — CLAPI - Corpus de Langues Parlees en Interaction: Online consultation is free; some corpus data downloads may require a free academic account. Licence is research-oriented and not clearly stated (recorded 'unknown'). The new ENS de Lyon site requires browser verification.
 - `other` — Okoo (France Televisions): Geo-restricted: most Okoo streaming is available only from France, an access barrier for a global learner pool despite being free and ad-free. (Radio-Canada OHdio and RTBF Auvio TV replay are similarly geo-limited for some content, while their audio streams free worldwide.)
 - `paywalled` — INA (Institut national de l'audiovisuel): NAMED ANCHOR, NOT included as an entry: the archive has largely migrated to the paid 'madelen' subscription (approx 2.99-3.99 EUR/month). Free consultation on ina.fr remains for a large historical set but ships without transcripts or CEFR scaffolding, lowering learner usability.
 
 **Registration-gated (free account; verify manually):**
-- CLAPI - Corpus de Langues Parlees en Interaction — https://clapi.icar.cnrs.fr
+- CLAPI – Corpus de langues parlées en interaction. [ICAR’s catalogue entry and access link](https://icar.cnrs.fr/carnets_de_recherche/logiciels-et-outils/) describes the corpus.
 
 **Wikimedia:** All seven requested Wikimedia-family targets exist and are active for French; 8 verified entries produced (Wikipedia yields two: the text corpus + a separate Spoken-Wikipedia audio entry). Every figure below was checked live on 2026-07-22 via Special:Statistiques, the MediaWiki/Tatoeba APIs, and archive.org (WebSearch budget was exhausted, so verification used WebFetch + curl against deterministic Wikimedia URLs).
 
@@ -859,8 +859,8 @@ These carry an open licence (public-domain / CC) and a clean Wikimedia/Gutenberg
 URLs the automated checker could not confirm as live from the CI sandbox. `dead` = fix or drop; `000`/geo = likely reachable in-region (verify in a browser).
 
 - `en` `en-britishcouncil-learnenglish` (HTTP 000) — https://learnenglish.britishcouncil.org/
-- `fr` `fr-cnrs-clapi` (HTTP 000) — https://clapi.icar.cnrs.fr
-- `no` `no-nrk-tv-dokumentar` (HTTP 404) — https://tv.nrk.no/kategori/dokumentar
+- `fr` `fr-cnrs-clapi` (HTTP 000) — [ICAR announced a new address](https://icar.cnrs.fr/reouverture-plateforme-clapi/). Browser verification still applies.
+- `no` `no-nrk-tv-dokumentar` (HTTP 404) — [NRK’s current documentary catalogue](https://tv.nrk.no/programmer/dokumentar) opened on 2026-12-19. Playback rights vary by title and region.
 - `no` `no-nrk-tv-drama-skam` (HTTP 404) — https://tv.nrk.no/serie/skam
 - `tr` `tr-yee-ogretim-portali` (HTTP 000) — https://turkce.yee.org.tr/
 - `zh` `zh-pts-drama` (HTTP 000) — https://www.pts.org.tw/

@@ -2161,7 +2161,7 @@
   category: transcript-corpus
   name: "CLAPI - Corpus de Langues Parlees en Interaction"
   publisher: "Laboratoire ICAR (CNRS / Universite Lyon 2 / ENS de Lyon)"
-  url: https://clapi.icar.cnrs.fr
+  url: https://clapi.ens-lyon.fr/
   medium: [audio, video, text]
   transcript: full
   subtitles: n/a
@@ -2178,11 +2178,9 @@
       Academic corpus of authentic spoken French interactions with time-aligned
       transcriptions plus audio/video. A rare freely consultable spoken-
       language/transcript resource for course design (data-source, not learner-
-      facing); some downloads may require a free academic account. HTTPS
-      canonical form unconfirmed this session (fetch to :443 was refused) -
-      verify http vs https at ingestion. [Link check: not reachable from the CI
-      sandbox (DNS resolves; datacenter-IP/geo block); verify from an in-region
-      browser — the source is established and expected live.]
+      facing). Some downloads may require a free academic account. ICAR
+      announced the move to ENS de Lyon. The new site requires browser
+      verification. Confirm access and reuse terms before preparing materials.
   verified: knowledge
   status: protected
 
@@ -5293,7 +5291,7 @@
   category: video-documentary
   name: "NRK TV - Dokumentar"
   publisher: "NRK (Norsk rikskringkasting)"
-  url: https://tv.nrk.no/kategori/dokumentar
+  url: https://tv.nrk.no/programmer/dokumentar
   medium: [video]
   transcript: partial
   subtitles: partial
@@ -5311,11 +5309,10 @@
       titles carry optional Norwegian same-language subtitles ('Norsk tekst') -
       the key pedagogical feature for intermediate learners. Some titles are
       geo-restricted outside Norway; screen individual titles, as the catalogue
-      includes sensitive subjects (crime, disaster). tv.nrk.no/serie/ content
-      pages confirmed live; the /kategori browse landing is client-rendered (see
-      QA note). [NRK TV drama/documentary is geo-restricted to Norway;
-      category/series pages return 404 to external IPs. Verify in-region.]
-  verified: 2026-07-22
+      includes sensitive subjects (crime, disaster). NRK lists the catalogue
+      under Kategorier → Dokumentar. Check playback and subtitle availability
+      in the learner’s region before assigning a programme.
+  verified: 2026-12-19
   status: protected
 
 - id: no-nrk-tv-drama-skam

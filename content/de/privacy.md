@@ -54,7 +54,7 @@ Reichweitenmessung beschrieben; Angaben zu weiteren Diensten stehen gesondert.
 **Sächsischer Datenschutz- und Transparenzbeauftragter**\
 Devrientstraße 1\
 01067 Dresden\
-<https://www.saechsdsb.de/>
+<https://www.datenschutz.sachsen.de/>
 
 ### Ihre Rechte
 
