@@ -76,7 +76,7 @@ Editorial independence is the defining axis for Chinese-language media and it sp
 - 中央研究院平衡語料庫 (Academia Sinica ASBC) — https://asbc.iis.sinica.edu.tw/
 
 **Free reading**
-- 台灣光華雜誌 Taiwan Panorama — https://www.taiwan-panorama.com/zh
+- 台灣光華雜誌 Taiwan Panorama — [the publisher’s directory of multilingual publications](https://www.mofa.gov.tw/cp.aspx?n=716) lists the available editions. Select 台灣光華雜誌 (中文) for Chinese. The media registry links directly to the Chinese edition.
 
 **Wikimedia:** All 8 entries verified live against Special:Statistics / Commons category pages / Tatoeba stats / Internet Archive on 2026-07-22. Counts cited are from those pages.
 
