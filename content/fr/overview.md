@@ -1,7 +1,7 @@
 ---
 title: "Aperçu de toutes les ressources"
-description: "Toutes les ressources sélectionnées avec des étiquettes de filtre, un réseau d'étiquettes et trois suggestions similaires calculées automatiquement par entrée. Aucun pistage, aucun envoi de données externe."
+description: "Filtrez par langue, compétence ou niveau. Ouvrez une fiche pour découvrir des ressources similaires ou explorez le réseau. Les filtres fonctionnent dans votre navigateur."
 layout: overview
 ---
 
-Toutes les ressources sélectionnées avec des étiquettes de filtre, un réseau d'étiquettes et trois suggestions similaires calculées automatiquement par entrée. Aucun pistage, aucun envoi de données externe.
+Filtrez par langue, compétence ou niveau. Ouvrez une fiche pour découvrir des ressources similaires ou explorez le réseau. Les filtres fonctionnent dans votre navigateur.

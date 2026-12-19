@@ -113,9 +113,7 @@ nav_unit:
 no_resources:
   other: Aucune ressource n'a encore été sélectionnée pour ce choix.
 overview_lead:
-  other: Toutes les ressources sélectionnées avec des étiquettes de filtre, un réseau
-    d'étiquettes et trois suggestions similaires calculées automatiquement par entrée.
-    Aucun pistage, aucun envoi de données externe.
+  other: Filtrez par langue, compétence ou niveau. Ouvrez une fiche pour découvrir des ressources similaires ou explorez le réseau. Les filtres fonctionnent dans votre navigateur.
 overview_title:
   other: Aperçu de toutes les ressources
 passt_zu:

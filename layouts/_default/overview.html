@@ -9,6 +9,7 @@
 {{ define "content" }}
 {{ $lang := .Site.Language.Lang }}
 <section class="container page">
+  {{ partial "catalogue-languages.html" . }}
   <article class="overview">
     <header>
       <h1 class="title">{{ .Title }}</h1>

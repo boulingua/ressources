@@ -61,9 +61,7 @@ n'est adressée à un fournisseur de polices externe.
 ## Liens externes
 
 Ce site est avant tout un répertoire de ressources externes.
-Cliquer sur un lien externe ne transmet aucune donnée de ce
-site vers la cible. Une fois sur le site cible, sa politique
-de confidentialité s'applique.
+Le catalogue n’utilise aucun pixel de comptage de la VG WORT. Lorsque vous suivez un lien externe, votre navigateur contacte le site de destination. Sa politique de confidentialité s’applique.
 
 ## SSL
 

@@ -1,9 +1,13 @@
 # Ressourcen
 
-Kuratierte Sammlung frei verfuegbarer Online-Ressourcen fuer
-Englisch, Franzoesisch und Deutsch als Fremdsprache.
+Kuratierte Sammlung frei verfügbarer Online-Ressourcen für
+Englisch, Französisch und Deutsch als Fremdsprache.
 
-Live: <https://boulingua.github.io/ressources/>
+[Deutsch](https://boulingua.github.io/ressources/de/) · [English](https://boulingua.github.io/ressources/en/) · [Français](https://boulingua.github.io/ressources/fr/)
+
+Der Einstieg ohne Sprachangabe öffnet die englische Fassung. Auf den
+Startseiten, in den Übersichten und Trefferlisten führt die Sprachwahl
+zur gleichen Auswahl in einer anderen Sprache.
 
 ## Lizenzen
 
@@ -35,7 +39,8 @@ hugo server --bind 127.0.0.1
 
 Die lokale Adresse wird von Hugo ausgegeben. Die Übersicht unter
 `/ressources/de/overview/` bietet Filter, Detailansichten und ein optionales
-Netzwerk. Alle Skripte werden lokal ausgeliefert. Der große Netzwerk-Code wird
+Netzwerk. Der [Datenschutzhinweis](https://boulingua.github.io/ressources/de/privacy/)
+erläutert die Reichweitenmessung. Der lokal ausgelieferte Netzwerk-Code wird
 erst nach einem Klick geladen. Ohne JavaScript bleiben die redaktionellen
 Ressourcenlisten auf der Startseite verfügbar.
 

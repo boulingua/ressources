@@ -1,7 +1,7 @@
 ---
 title: "Overview of all resources"
-description: "All curated resources with filter chips, a label network and three automatically suggested similar entries per item. No tracking, no external data flow."
+description: "Filter by language, skill or level. Open an entry to see related resources, or explore the network. Filtering takes place in your browser."
 layout: overview
 ---
 
-All curated resources with filter chips, a label network and three automatically suggested similar entries per item. No tracking, no external data flow.
+Filter by language, skill or level. Open an entry to see related resources, or explore the network. Filtering takes place in your browser.

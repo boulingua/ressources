@@ -1,7 +1,7 @@
 ---
 title: "Übersicht aller Ressourcen"
-description: "Alle kuratierten Ressourcen mit Filter-Chips, Label-Netzwerk und drei automatisch ermittelten ähnlichen Vorschlägen pro Eintrag. Kein Tracking, kein externer Datenfluss."
+description: "Nach Sprache, Fertigkeit oder Niveau filtern. Jeder Eintrag führt zu ähnlichen Materialien. Das Netzwerk zeigt ihre Verbindungen. Die Filter arbeiten im Browser."
 layout: overview
 ---
 
-Alle kuratierten Ressourcen mit Filter-Chips, Label-Netzwerk und drei automatisch ermittelten ähnlichen Vorschlägen pro Eintrag. Kein Tracking, kein externer Datenfluss.
+Nach Sprache, Fertigkeit oder Niveau filtern. Jeder Eintrag führt zu ähnlichen Materialien. Das Netzwerk zeigt ihre Verbindungen. Die Filter arbeiten im Browser.

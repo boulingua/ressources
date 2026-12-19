@@ -112,8 +112,7 @@ nav_unit:
 no_resources:
   other: No resources have been curated for this selection yet.
 overview_lead:
-  other: All curated resources with filter chips, a label network and three automatically
-    suggested similar entries per item. No tracking, no external data flow.
+  other: Filter by language, skill or level. Open an entry to see related resources, or explore the network. Filtering takes place in your browser.
 overview_title:
   other: Overview of all resources
 passt_zu:

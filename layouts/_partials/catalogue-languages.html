@@ -1,0 +1,7 @@
+{{- $label := index (dict "en" "Display language" "de" "Anzeigesprache" "fr" "Langue d’affichage") .Language.Lang -}}
+<nav class="catalogue-languages" aria-label="{{ $label }}">
+  {{- range .AllTranslations }}
+    <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}"
+       {{- if eq .Language.Lang $.Language.Lang }} aria-current="page"{{ end }}>{{ .Language.LanguageName }}</a>
+  {{- end }}
+</nav>

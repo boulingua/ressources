@@ -100,24 +100,9 @@ einen täglich wechselnden, gesalzenen Hash gezählt. Rechtsgrundlage ist
 Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer datensparsamen,
 anonymen Reichweitenmessung).
 
-### VG Wort Zählpixel (Standard)
+### VG WORT
 
-Auf einzelnen, kennzeichenpflichtig angemeldeten Inhaltsseiten
-kann ein **Zählpixel** der Verwertungsgesellschaft WORT
-eingebunden sein:
-
-**Verwertungsgesellschaft WORT (VG WORT)**\
-Untere Weidenstraße 5\
-81543 München\
-Deutschland\
-<https://www.vgwort.de/>
-
-Zweck: Erfassung statistischer Kennzahlen zur Berechnung von
-Vergütungsansprüchen gemäß § 53 UrhG / METIS-Programm. Es werden
-**keine Cookies** gesetzt; die IP-Adresse wird durch VG Wort
-SHA-256-gehasht und gekürzt. Verarbeitung auf Servern in
-Deutschland. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO.
-<https://www.vgwort.de/datenschutz.html>
+Der Ressourcenkatalog verwendet keine Zählmarken der VG WORT.
 
 ### GitHub Pages
 

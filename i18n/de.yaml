@@ -116,8 +116,7 @@ nav_unit:
 no_resources:
   other: Für diese Auswahl sind noch keine Ressourcen kuratiert.
 overview_lead:
-  other: Alle kuratierten Ressourcen mit Filter-Chips, Label-Netzwerk und drei automatisch
-    ermittelten ähnlichen Vorschlägen pro Eintrag. Kein Tracking, kein externer Datenfluss.
+  other: Nach Sprache, Fertigkeit oder Niveau filtern. Jeder Eintrag führt zu ähnlichen Materialien. Das Netzwerk zeigt ihre Verbindungen. Die Filter arbeiten im Browser.
 overview_title:
   other: Übersicht aller Ressourcen
 passt_zu:

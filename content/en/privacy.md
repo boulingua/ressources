@@ -58,9 +58,7 @@ external font provider.
 ## External links
 
 This site is primarily a directory of external resources.
-Clicking an external link does not transmit any data from
-this site to the destination. Once you follow the link, the
-target site's privacy policy applies.
+The catalogue uses no VG WORT counting pixels. When you follow an external link, your browser connects to the destination website and its privacy policy applies.
 
 ## SSL
 

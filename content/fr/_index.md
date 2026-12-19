@@ -10,13 +10,17 @@ La sélection porte sur des ressources en ligne librement accessibles pour l’a
 
 </div>
 
+[Aperçu de toutes les ressources](overview/)
+
 ## Points d'entrée
 
 <div class="card-grid">
 
 <div class="entry-card">
 
-### [Par langue](nach_sprache/englisch/)
+### Par langue
+
+[Allemand](nach_sprache/deutsch/) · [Anglais](nach_sprache/englisch/) · [Français](nach_sprache/franzoesisch/)
 
 Une sélection distincte est proposée pour l’anglais, le français et l’allemand.
 
@@ -24,7 +28,9 @@ Une sélection distincte est proposée pour l’anglais, le français et l’all
 
 <div class="entry-card">
 
-### [Par compétence](nach_fertigkeit/hoeren/)
+### Par compétence
+
+[Grammaire](nach_fertigkeit/grammatik/) · [Compréhension orale](nach_fertigkeit/hoeren/) · [Culture](nach_fertigkeit/landeskunde/) · [Compréhension écrite](nach_fertigkeit/lesen/) · [Expression écrite](nach_fertigkeit/schreiben/) · [Expression orale](nach_fertigkeit/sprechen/) · [Lexique](nach_fertigkeit/wortschatz/)
 
 Choisissez la compréhension orale ou écrite, l’expression écrite ou orale, la grammaire, le lexique ou la culture.
 
@@ -32,7 +38,9 @@ Choisissez la compréhension orale ou écrite, l’expression écrite ou orale, 
 
 <div class="entry-card">
 
-### [Par niveau](nach_niveau/a1/)
+### Par niveau
+
+[A1](nach_niveau/a1/) · [A2](nach_niveau/a2/) · [B1](nach_niveau/b1/) · [B2](nach_niveau/b2/) · [C1](nach_niveau/c1/)
 
 Sélectionnez un niveau du CECR, de A1 à C1, pour afficher toutes les ressources adaptées à ce niveau.
 
@@ -40,7 +48,9 @@ Sélectionnez un niveau du CECR, de A1 à C1, pour afficher toutes les ressource
 
 <div class="entry-card">
 
-### [Par unité](nach_unit/efl/)
+### Par unité
+
+[DAF](nach_unit/daf/) · [EFL](nach_unit/efl/) · [FLE](nach_unit/fle/)
 
 Retrouvez les ressources associées à chaque unité des sites EFL, FLE et DaF.
 

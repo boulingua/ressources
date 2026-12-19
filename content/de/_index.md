@@ -10,13 +10,17 @@ Die Sammlung umfasst frei zugängliche Online-Materialien für Englisch, Franzö
 
 </div>
 
+[Übersicht aller Ressourcen](overview/)
+
 ## Einstiegspunkte
 
 <div class="card-grid">
 
 <div class="entry-card">
 
-### [Nach Sprache](nach_sprache/englisch/)
+### Nach Sprache
+
+[Deutsch](nach_sprache/deutsch/) · [Englisch](nach_sprache/englisch/) · [Französisch](nach_sprache/franzoesisch/)
 
 Für Englisch, Französisch und Deutsch steht jeweils eine eigene Auswahl zur Verfügung.
 
@@ -24,7 +28,9 @@ Für Englisch, Französisch und Deutsch steht jeweils eine eigene Auswahl zur Ve
 
 <div class="entry-card">
 
-### [Nach Fertigkeit](nach_fertigkeit/hoeren/)
+### Nach Fertigkeit
+
+[Grammatik](nach_fertigkeit/grammatik/) · [Hören](nach_fertigkeit/hoeren/) · [Landeskunde](nach_fertigkeit/landeskunde/) · [Lesen](nach_fertigkeit/lesen/) · [Schreiben](nach_fertigkeit/schreiben/) · [Sprechen](nach_fertigkeit/sprechen/) · [Wortschatz](nach_fertigkeit/wortschatz/)
 
 Wählen Sie Hören, Lesen, Schreiben, Sprechen, Grammatik, Wortschatz oder Landeskunde.
 
@@ -32,7 +38,9 @@ Wählen Sie Hören, Lesen, Schreiben, Sprechen, Grammatik, Wortschatz oder Lande
 
 <div class="entry-card">
 
-### [Nach Niveau](nach_niveau/a1/)
+### Nach Niveau
+
+[A1](nach_niveau/a1/) · [A2](nach_niveau/a2/) · [B1](nach_niveau/b1/) · [B2](nach_niveau/b2/) · [C1](nach_niveau/c1/)
 
 Wählen Sie ein CEFR-Niveau von A1 bis C1, um alle dafür geeigneten Ressourcen anzuzeigen.
 
@@ -40,7 +48,9 @@ Wählen Sie ein CEFR-Niveau von A1 bis C1, um alle dafür geeigneten Ressourcen 
 
 <div class="entry-card">
 
-### [Nach Unit](nach_unit/efl/)
+### Nach Unit
+
+[DAF](nach_unit/daf/) · [EFL](nach_unit/efl/) · [FLE](nach_unit/fle/)
 
 Hier finden Sie die Materialien, die einzelnen Unterrichtseinheiten von EFL, FLE und DaF zugeordnet sind.
 

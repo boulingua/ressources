@@ -378,3 +378,11 @@ body[class] :is(a, summary, button) { transition-property: transform, box-shadow
 body[class] .content article p { text-align: start; }
 body[class] .content .card-grid { grid-template-columns: repeat(auto-fit, minmax(min(32rem, 100%), 1fr)); }
 body[class] .hero p { max-width: 66rem; }
+
+.catalogue-languages { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; }
+.catalogue-languages a { display: inline-block; padding-block: .6rem; }
+.catalogue-languages [aria-current] {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}

@@ -10,13 +10,17 @@ The collection covers freely accessible online resources for English, French and
 
 </div>
 
+[Overview of all resources](overview/)
+
 ## Entry points
 
 <div class="card-grid">
 
 <div class="entry-card">
 
-### [By language](nach_sprache/englisch/)
+### By language
+
+[German](nach_sprache/deutsch/) · [English](nach_sprache/englisch/) · [French](nach_sprache/franzoesisch/)
 
 Separate selections are available for English, French and German.
 
@@ -24,7 +28,9 @@ Separate selections are available for English, French and German.
 
 <div class="entry-card">
 
-### [By skill](nach_fertigkeit/hoeren/)
+### By skill
+
+[Grammar](nach_fertigkeit/grammatik/) · [Listening](nach_fertigkeit/hoeren/) · [Culture](nach_fertigkeit/landeskunde/) · [Reading](nach_fertigkeit/lesen/) · [Writing](nach_fertigkeit/schreiben/) · [Speaking](nach_fertigkeit/sprechen/) · [Vocabulary](nach_fertigkeit/wortschatz/)
 
 Select listening, reading, writing, speaking, grammar, vocabulary or culture.
 
@@ -32,7 +38,9 @@ Select listening, reading, writing, speaking, grammar, vocabulary or culture.
 
 <div class="entry-card">
 
-### [By level](nach_niveau/a1/)
+### By level
+
+[A1](nach_niveau/a1/) · [A2](nach_niveau/a2/) · [B1](nach_niveau/b1/) · [B2](nach_niveau/b2/) · [C1](nach_niveau/c1/)
 
 Select a CEFR level from A1 to C1 to display all resources suitable for that level.
 
@@ -40,7 +48,9 @@ Select a CEFR level from A1 to C1 to display all resources suitable for that lev
 
 <div class="entry-card">
 
-### [By unit](nach_unit/efl/)
+### By unit
+
+[DAF](nach_unit/daf/) · [EFL](nach_unit/efl/) · [FLE](nach_unit/fle/)
 
 Find the resources assigned to individual units on the EFL, FLE and DaF sites.
 

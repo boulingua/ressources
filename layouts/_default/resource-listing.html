@@ -53,6 +53,7 @@
   {{ $resources = sort $resources "title" }}
 
   <section class="container page">
+  {{ partial "catalogue-languages.html" . }}
     <article class="resource-listing">
       <header>
         <h1 class="title">{{ .Title }}</h1>
@@ -63,6 +64,7 @@
 
       {{ if eq (len $resources) 0 }}
         <p class="no-resources">{{ i18n "no_resources" }}</p>
+        <a href="{{ "overview/" | relLangURL }}">{{ i18n "overview_title" }}</a>
       {{ else }}
         <div class="resource-list">
           {{ range $resources }}

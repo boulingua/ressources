@@ -228,9 +228,9 @@ UI = {
         "fr": "Aperçu de toutes les ressources",
     },
     "overview_lead": {
-        "de": "Alle kuratierten Ressourcen mit Filter-Chips, Label-Netzwerk und drei automatisch ermittelten ähnlichen Vorschlägen pro Eintrag. Kein Tracking, kein externer Datenfluss.",
-        "en": "All curated resources with filter chips, a label network and three automatically suggested similar entries per item. No tracking, no external data flow.",
-        "fr": "Toutes les ressources sélectionnées avec des étiquettes de filtre, un réseau d'étiquettes et trois suggestions similaires calculées automatiquement par entrée. Aucun pistage, aucun envoi de données externe.",
+        "de": "Nach Sprache, Fertigkeit oder Niveau filtern. Jeder Eintrag führt zu ähnlichen Materialien. Das Netzwerk zeigt ihre Verbindungen. Die Filter arbeiten im Browser.",
+        "en": "Filter by language, skill or level. Open an entry to see related resources, or explore the network. Filtering takes place in your browser.",
+        "fr": "Filtrez par langue, compétence ou niveau. Ouvrez une fiche pour découvrir des ressources similaires ou explorez le réseau. Les filtres fonctionnent dans votre navigateur.",
     },
 
     "unit_efl_grade_lead": {

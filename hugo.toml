@@ -1,7 +1,7 @@
 baseURL = "https://boulingua.github.io/ressources/"
 title = "#ressources"
-languageCode = "de"
-defaultContentLanguage = "de"
+languageCode = "en"
+defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = true
 enableRobotsTXT = true
 enableEmoji = false
@@ -57,7 +57,7 @@ enableEmoji = false
       description = "Curated online resources for English, French and German as a foreign language."
 
   [languages.fr]
-    languageName = "Francais"
+    languageName = "Français"
     languageCode = "fr"
     contentDir = "content/fr"
     weight = 3
@@ -66,16 +66,12 @@ enableEmoji = false
       description = "Ressources en ligne selectionnees pour l'anglais, le francais et l'allemand langue etrangere."
 
 # ---- Menus -------------------------------------------------------
-# Top-level navigation reproduces the Quarto navbar 1:1. Per-language
-# menus are populated by the language picker on /; the entry-point
-# sub-navbar (Sprache/Fertigkeit/Niveau/Unit) is a separate JS-driven
-# bar that lives under /{de,en,fr}/.
+# Keep menu paths relative to their current language.
 
-# Per-language menus. Coder renders menu URLs as language-relative
-# (it concatenates them onto the language root), so the URL field
-# must NOT include the leading /<lang>/ — just the path within the
-# language tree.
-
+[[languages.de.menu.main]]
+  name = "Übersicht"
+  weight = -1
+  url = "overview/"
 [[languages.de.menu.main]]
   name = "About"
   weight = 1
@@ -94,6 +90,10 @@ enableEmoji = false
   url = "disclaimer/"
 
 [[languages.en.menu.main]]
+  name = "Overview"
+  weight = -1
+  url = "overview/"
+[[languages.en.menu.main]]
   name = "About"
   weight = 1
   url = "about/"
@@ -111,15 +111,19 @@ enableEmoji = false
   url = "disclaimer/"
 
 [[languages.fr.menu.main]]
-  name = "A propos"
+  name = "Aperçu"
+  weight = -1
+  url = "overview/"
+[[languages.fr.menu.main]]
+  name = "À propos"
   weight = 1
   url = "about/"
 [[languages.fr.menu.main]]
-  name = "Mentions legales"
+  name = "Mentions légales"
   weight = 2
   url = "imprint/"
 [[languages.fr.menu.main]]
-  name = "Confidentialite"
+  name = "Confidentialité"
   weight = 3
   url = "privacy/"
 [[languages.fr.menu.main]]
